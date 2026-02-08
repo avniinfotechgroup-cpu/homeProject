@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  color: #111827;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Ensure inputs and text areas have visible text */
+input, select, textarea {
+  color: #111827;
+}
+
+input::placeholder, textarea::placeholder {
+  color: #6b7280;
+}
+
+/* Ensure code/pre blocks have visible text */
+code, pre {
+  color: #1f2937;
+}
+
+/* Dark text for any remaining primary-style elements */
+.text-brand-on-dark {
+  color: #111827 !important;
+}
+
+
